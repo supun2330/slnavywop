@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>W&OP Login</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <div class="login-wrapper">
+    <div class="login-box">
+      <div class="anchor-icon">
+        <i class="fa-solid fa-anchor"></i>
+      </div>
+      <h2>W&amp;OP Login</h2>
+      <div class="input-group">
+        <i class="fa-solid fa-user"></i>
+        <input type="text" id="username" placeholder="Username" autocomplete="off"/>
+      </div>
+      <div class="input-group">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" id="password" placeholder="Password"/>
+      </div>
+      <div id="error-msg" class="error-msg hidden">Invalid username or password.</div>
+      <button onclick="doLogin()">Login</button>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
